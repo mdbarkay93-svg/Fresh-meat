@@ -1,0 +1,6 @@
+{
+  "name": "FreshMeat Express - Fresh Chicken & Mutton Delivery",
+  "description": "Online fresh mutton and chicken delivery platform with live order tracking, express home delivery, subscription plans, ratings & reviews, and online payment.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
